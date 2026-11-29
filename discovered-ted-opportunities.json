@@ -1,7 +1,7 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-11-28T15:35:07.475Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261029 SORT BY publication-date DESC",
+  "generated_at": "2026-11-29T15:36:45.733Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261030 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
     {
@@ -40,39 +40,6 @@
       }
     },
     {
-      "id": "ted_826131_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Internetseitenbetreiberdienste – Lernplattform ILIAS - PR1272158-9753-I",
-      "deadline": null,
-      "buyer_or_program": "Fraunhofer-Gesellschaft - Einkauf B12",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/826131-2026"
-      ],
-      "ted": {
-        "publication_number": "826131-2026",
-        "publication_date": "2026-11-27+01:00",
-        "cpv": [
-          "72415000",
-          "72415000"
-        ]
-      }
-    },
-    {
       "id": "ted_825371_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Softwarepaket für die Unternehmensressourcenplanung (ERP) – Plattformbasierte SaaS-Anwendungslandschaft für die Unternehmensressourcenplanung (ERP) mit einem integrierten PSA-/ERP-Kernsystem",
@@ -104,6 +71,39 @@
           "48400000",
           "48451000",
           "48400000"
+        ]
+      }
+    },
+    {
+      "id": "ted_826131_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Internetseitenbetreiberdienste – Lernplattform ILIAS - PR1272158-9753-I",
+      "deadline": null,
+      "buyer_or_program": "Fraunhofer-Gesellschaft - Einkauf B12",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/826131-2026"
+      ],
+      "ted": {
+        "publication_number": "826131-2026",
+        "publication_date": "2026-11-27+01:00",
+        "cpv": [
+          "72415000",
+          "72415000"
         ]
       }
     },
@@ -1551,113 +1551,6 @@
           "79411100",
           "79411000",
           "79411100"
-        ]
-      }
-    },
-    {
-      "id": "ted_751705_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Server – GPU-Serversystem",
-      "deadline": "2026-11-24T23:59:59+01:00",
-      "buyer_or_program": "Universität Koblenz",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/751705-2026"
-      ],
-      "ted": {
-        "publication_number": "751705-2026",
-        "publication_date": "2026-10-29+01:00",
-        "cpv": [
-          "48820000",
-          "48822000",
-          "48820000",
-          "48822000"
-        ]
-      }
-    },
-    {
-      "id": "ted_751877_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Geologische, ozeanografische und hydrologische Untersuchungen – RV Hydrogeologische Modellierung und Data Science",
-      "deadline": null,
-      "buyer_or_program": "Bundesgesellschaft für Endlagerung mbH (BGE)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/751877-2026"
-      ],
-      "ted": {
-        "publication_number": "751877-2026",
-        "publication_date": "2026-10-29+01:00",
-        "cpv": [
-          "71351900",
-          "71351900"
-        ]
-      }
-    },
-    {
-      "id": "ted_751925_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Rahmenvereinbarung zum Einsatz von KI zur Unterstützung der Krankenhausabrechnungsprüfung sowie zu Compliance, KI-Governance und Managementsystemen",
-      "deadline": "2026-11-20T23:59:59+01:00",
-      "buyer_or_program": "MD-IT GmbH",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 66,
-      "product_matches": [
-        "PrüfPilot",
-        "GitLaw",
-        "CareOS"
-      ],
-      "why_fit": "Keyword-level discovery matched PrüfPilot, GitLaw, CareOS. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/751925-2026"
-      ],
-      "ted": {
-        "publication_number": "751925-2026",
-        "publication_date": "2026-10-29+01:00",
-        "cpv": [
-          "72000000",
-          "72000000",
-          "72220000",
-          "48000000"
         ]
       }
     }
