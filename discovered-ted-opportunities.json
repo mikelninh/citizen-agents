@@ -1,9 +1,79 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-02T02:40:37.046Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261102 SORT BY publication-date DESC",
+  "generated_at": "2026-12-03T07:29:39.933Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261103 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_840815_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 8, Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI",
+      "deadline": "2027-01-06T10:00:00+01:00",
+      "buyer_or_program": "Staatliches Bauamt Krumbach",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/840815-2026"
+      ],
+      "ted": {
+        "publication_number": "840815-2026",
+        "publication_date": "2026-12-03+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
+        ]
+      }
+    },
+    {
+      "id": "ted_841216_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung HLS, Anlagengruppen 1, 2, 3 und 7, Leistungsphasen 1-9 gemäß §§ 53 ff. HOAI",
+      "deadline": "2027-01-06T10:00:00+01:00",
+      "buyer_or_program": "Staatliches Bauamt Krumbach",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/841216-2026"
+      ],
+      "ted": {
+        "publication_number": "841216-2026",
+        "publication_date": "2026-12-03+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
+        ]
+      }
+    },
     {
       "id": "ted_838729_2026",
       "type": "tender_candidate",
@@ -426,41 +496,6 @@
       }
     },
     {
-      "id": "ted_811951_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Leistungen der Objektplanung Gebäude und Innenräume, LPH 1-9 gemäß §§ 33 ff. HOAI, Leistungen der BIM-Gesamtkoordination",
-      "deadline": null,
-      "buyer_or_program": "Staatliches Bauamt Krumbach",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/811951-2026"
-      ],
-      "ted": {
-        "publication_number": "811951-2026",
-        "publication_date": "2026-11-23+01:00",
-        "cpv": [
-          "71000000",
-          "71000000"
-        ]
-      }
-    },
-    {
       "id": "ted_811661_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | TGA",
@@ -488,6 +523,41 @@
       ],
       "ted": {
         "publication_number": "811661-2026",
+        "publication_date": "2026-11-23+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
+        ]
+      }
+    },
+    {
+      "id": "ted_811951_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Leistungen der Objektplanung Gebäude und Innenräume, LPH 1-9 gemäß §§ 33 ff. HOAI, Leistungen der BIM-Gesamtkoordination",
+      "deadline": null,
+      "buyer_or_program": "Staatliches Bauamt Krumbach",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/811951-2026"
+      ],
+      "ted": {
+        "publication_number": "811951-2026",
         "publication_date": "2026-11-23+01:00",
         "cpv": [
           "71000000",
@@ -1085,45 +1155,6 @@
       }
     },
     {
-      "id": "ted_773326_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Rahmenvereinbarung zum Einsatz von KI zur Unterstützung der Krankenhausabrechnungsprüfung sowie zu Compliance, KI-Governance und Managementsystemen",
-      "deadline": "2026-11-20T23:59:59+01:00",
-      "buyer_or_program": "MD-IT GmbH",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 66,
-      "product_matches": [
-        "PrüfPilot",
-        "GitLaw",
-        "CareOS"
-      ],
-      "why_fit": "Keyword-level discovery matched PrüfPilot, GitLaw, CareOS. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/773326-2026"
-      ],
-      "ted": {
-        "publication_number": "773326-2026",
-        "publication_date": "2026-11-06+01:00",
-        "cpv": [
-          "72000000",
-          "72000000",
-          "72220000",
-          "48000000"
-        ]
-      }
-    },
-    {
       "id": "ted_768252_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Zentralrechner – V444_2026 Rechenknoten für HPC-Cluster",
@@ -1185,6 +1216,41 @@
       ],
       "ted": {
         "publication_number": "766689-2026",
+        "publication_date": "2026-11-04+01:00",
+        "cpv": [
+          "71300000",
+          "71300000"
+        ]
+      }
+    },
+    {
+      "id": "ted_767113_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Ingenieurbüros – Sanierung Labor- und Bürogebäude Robert-Hooke-Str. 5 am Standort DLR Bremen - Leistungen der Technischen Ausrüstung ELT, ALG 4, 5, 6 und 8, Leistungsphasen 2-3, 5-8 gemäß §§ 53 ff. HOAI",
+      "deadline": null,
+      "buyer_or_program": "Deutsches Zentrum für Luft-und Raumfahrt e. V. | TI-ZVM",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/767113-2026"
+      ],
+      "ted": {
+        "publication_number": "767113-2026",
         "publication_date": "2026-11-04+01:00",
         "cpv": [
           "71300000",
@@ -1310,41 +1376,6 @@
       }
     },
     {
-      "id": "ted_767113_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen von Ingenieurbüros – Sanierung Labor- und Bürogebäude Robert-Hooke-Str. 5 am Standort DLR Bremen - Leistungen der Technischen Ausrüstung ELT, ALG 4, 5, 6 und 8, Leistungsphasen 2-3, 5-8 gemäß §§ 53 ff. HOAI",
-      "deadline": null,
-      "buyer_or_program": "Deutsches Zentrum für Luft-und Raumfahrt e. V. | TI-ZVM",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/767113-2026"
-      ],
-      "ted": {
-        "publication_number": "767113-2026",
-        "publication_date": "2026-11-04+01:00",
-        "cpv": [
-          "71300000",
-          "71300000"
-        ]
-      }
-    },
-    {
       "id": "ted_761955_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Dienstleistungen von Ingenieurbüros – Sanierung Labor- und Bürogebäude Robert-Hooke-Str. 5 am Standort DLR Bremen - Leistungen der Technischen Ausrüstung HLS, ALG 1, 2 und 3, Leistungsphasen 2-8 gemäß §§ 53 ff. HOAI",
@@ -1450,39 +1481,6 @@
       }
     },
     {
-      "id": "ted_762894_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Supercomputer – Erweiterung der ML Cloud Tübingen am HLRS",
-      "deadline": null,
-      "buyer_or_program": "Eberhard Karls Universität Tübingen",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/762894-2026"
-      ],
-      "ted": {
-        "publication_number": "762894-2026",
-        "publication_date": "2026-11-03+01:00",
-        "cpv": [
-          "30211100",
-          "30211100"
-        ]
-      }
-    },
-    {
       "id": "ted_762871_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Systemdienstleistungen und Unterstützungsdienste – Beschaffung von GPU- und CPU-Rechenleistung zum Training eines LLM",
@@ -1521,11 +1519,11 @@
       }
     },
     {
-      "id": "ted_759169_2026",
+      "id": "ted_762894_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Bereitstellung von Software – Vergabe eines BVG-weiten BMS-Systems (Betriebshof-Management-System)",
+      "headline": "Deutschland – Supercomputer – Erweiterung der ML Cloud Tübingen am HLRS",
       "deadline": null,
-      "buyer_or_program": "Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft",
+      "buyer_or_program": "Eberhard Karls Universität Tübingen",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
       "fit_score": 50,
       "product_matches": [],
@@ -1542,120 +1540,14 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/759169-2026"
+        "https://ted.europa.eu/de/notice/-/detail/762894-2026"
       ],
       "ted": {
-        "publication_number": "759169-2026",
-        "publication_date": "2026-11-02+01:00",
+        "publication_number": "762894-2026",
+        "publication_date": "2026-11-03+01:00",
         "cpv": [
-          "72268000",
-          "72227000",
-          "72263000",
-          "48810000",
-          "48000000",
-          "48100000",
-          "48211000",
-          "48218000",
-          "48820000",
-          "48810000",
-          "72000000",
-          "72200000",
-          "72260000",
-          "72267000",
-          "72250000",
-          "72263000",
-          "30200000",
-          "30230000",
-          "51610000",
-          "72268000",
-          "72227000",
-          "72263000",
-          "48810000",
-          "48000000",
-          "48100000",
-          "48211000",
-          "48218000",
-          "48820000",
-          "48810000",
-          "72000000",
-          "72200000",
-          "72260000",
-          "72267000",
-          "72250000",
-          "72263000",
-          "30200000",
-          "30230000",
-          "51610000"
-        ]
-      }
-    },
-    {
-      "id": "ted_758867_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Labormöbel – V456_2026 - HiPOLE - Laborausstattung inkl. Planung (Lab2Fab)",
-      "deadline": "2026-12-01T23:45:00+02:00",
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/758867-2026"
-      ],
-      "ted": {
-        "publication_number": "758867-2026",
-        "publication_date": "2026-11-02+01:00",
-        "cpv": [
-          "39180000",
-          "39180000"
-        ]
-      }
-    },
-    {
-      "id": "ted_758427_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen in Verbindung mit der Forstwirtschaft – Gesamtwaldprojekt",
-      "deadline": null,
-      "buyer_or_program": "Staatsbetrieb Sachsenforst - Geschäftsleitung",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/758427-2026"
-      ],
-      "ted": {
-        "publication_number": "758427-2026",
-        "publication_date": "2026-11-02+01:00",
-        "cpv": [
-          "77230000",
-          "72310000",
-          "77230000",
-          "72310000"
+          "30211100",
+          "30211100"
         ]
       }
     }
