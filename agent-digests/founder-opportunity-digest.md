@@ -1,6 +1,6 @@
 # Founder Opportunity Digest
-Generated: 2026-12-04T14:54:49.628Z
-Open: **34** · Qualified: **3** · Automated new: **39** · Partner-route: **0** · Won: **0** · Observed revenue: **€0**
+Generated: 2026-12-05T15:40:37.737Z
+Open: **30** · Qualified: **3** · Automated new: **34** · Partner-route: **0** · Won: **0** · Observed revenue: **€0**
 > Revenue stays €0 until a WON record has award/contract/payment evidence. Automated TED hits are candidates until requirements are reviewed. Candidate partners are leads to qualify, not claims that they will bid.
 ## Deutschland – Forschungs- und Entwicklungsdienste und zugehörige Beratung – [Ne-Trust] Negative-Trust-Architekturen
 **Origin:** TED_AUTOMATED · **Score:** 80/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
@@ -21,49 +21,43 @@ Open: **34** · Qualified: **3** · Automated new: **39** · Partner-route: **0*
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen
-**Origin:** TED_AUTOMATED · **Score:** 69/100 · **Route:** REVIEW · **6d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 69/100 · **Route:** REVIEW · **5d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen
-**Origin:** TED_AUTOMATED · **Score:** 69/100 · **Route:** REVIEW · **6d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 69/100 · **Route:** REVIEW · **5d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
-## Deutschland – Dienstleistungen von Ingenieurbüros – Sanierung Labor- und Bürogebäude Robert-Hooke-Str. 5 am Standort DLR Bremen - Leistungen der Sicherheits- und Gesundheitsschutz Koordination (SiGeKO)
-**Origin:** TED_AUTOMATED · **Score:** 69/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
-**Why fit:** Keyword-level discovery matched CARE / Public Service systems, CareOS. Full requirements still need review.
-**Best proof:** CARE / Public Service systems
-**Next action:** Open the official TED notice
-**Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | Objektplanung
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **32d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **31d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | TGA
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **32d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **31d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 8, Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **33d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **32d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung HLS, Anlagengruppen 1, 2, 3 und 7, Leistungsphasen 1-9 gemäß §§ 53 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **33d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **32d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Tragwerksplanung, LPH 1-6 gemäß §§ 49 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **33d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **32d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
@@ -90,5 +84,11 @@ Open: **34** · Qualified: **3** · Automated new: **39** · Partner-route: **0*
 **Origin:** TED_AUTOMATED · **Score:** 65/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
+**Next action:** Open the official TED notice
+**Approval:** required before external action
+## Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – Scanner Hub Digitale Pathologie
+**Origin:** TED_AUTOMATED · **Score:** 57/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
+**Why fit:** Keyword-level discovery matched CareOS. Full requirements still need review.
+**Best proof:** CareOS
 **Next action:** Open the official TED notice
 **Approval:** required before external action
