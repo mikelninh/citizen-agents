@@ -1,7 +1,7 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-05T15:40:37.268Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261105 SORT BY publication-date DESC",
+  "generated_at": "2026-12-06T15:42:40.690Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261106 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
     {
@@ -322,6 +322,39 @@
       }
     },
     {
+      "id": "ted_826131_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Internetseitenbetreiberdienste – Lernplattform ILIAS - PR1272158-9753-I",
+      "deadline": null,
+      "buyer_or_program": "Fraunhofer-Gesellschaft - Einkauf B12",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/826131-2026"
+      ],
+      "ted": {
+        "publication_number": "826131-2026",
+        "publication_date": "2026-11-27+01:00",
+        "cpv": [
+          "72415000",
+          "72415000"
+        ]
+      }
+    },
+    {
       "id": "ted_825371_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Softwarepaket für die Unternehmensressourcenplanung (ERP) – Plattformbasierte SaaS-Anwendungslandschaft für die Unternehmensressourcenplanung (ERP) mit einem integrierten PSA-/ERP-Kernsystem",
@@ -353,39 +386,6 @@
           "48400000",
           "48451000",
           "48400000"
-        ]
-      }
-    },
-    {
-      "id": "ted_826131_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Internetseitenbetreiberdienste – Lernplattform ILIAS - PR1272158-9753-I",
-      "deadline": null,
-      "buyer_or_program": "Fraunhofer-Gesellschaft - Einkauf B12",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/826131-2026"
-      ],
-      "ted": {
-        "publication_number": "826131-2026",
-        "publication_date": "2026-11-27+01:00",
-        "cpv": [
-          "72415000",
-          "72415000"
         ]
       }
     },
@@ -1185,40 +1185,6 @@
         "cpv": [
           "32000000",
           "32000000"
-        ]
-      }
-    },
-    {
-      "id": "ted_768252_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Zentralrechner – V444_2026 Rechenknoten für HPC-Cluster",
-      "deadline": "2026-10-23T10:00:00+02:00",
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/768252-2026"
-      ],
-      "ted": {
-        "publication_number": "768252-2026",
-        "publication_date": "2026-11-05+01:00",
-        "cpv": [
-          "30211000",
-          "30211000",
-          "30211000"
         ]
       }
     }
