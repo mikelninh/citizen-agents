@@ -1,9 +1,83 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-06T15:42:40.690Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261106 SORT BY publication-date DESC",
+  "generated_at": "2026-12-07T19:41:34.179Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261107 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_847576_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Vergabe eines Rahmenvertrages \"Digitale Transformation\"",
+      "deadline": null,
+      "buyer_or_program": "Vergabe eines Rahmenvertrages \"Digitale Transformation\"",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/847576-2026"
+      ],
+      "ted": {
+        "publication_number": "847576-2026",
+        "publication_date": "2026-12-07+01:00",
+        "cpv": [
+          "72000000",
+          "72224000",
+          "72266000",
+          "72000000",
+          "72224000",
+          "72266000"
+        ]
+      }
+    },
+    {
+      "id": "ted_849914_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Softwareprogrammierung und -beratung – Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)",
+      "deadline": "2027-01-06T23:59:59+01:00",
+      "buyer_or_program": "Nordseebad Carolinensiel-Harlesiel GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/849914-2026"
+      ],
+      "ted": {
+        "publication_number": "849914-2026",
+        "publication_date": "2026-12-07+01:00",
+        "cpv": [
+          "72200000",
+          "72212000",
+          "72212900",
+          "72200000",
+          "72212000",
+          "72212900"
+        ]
+      }
+    },
     {
       "id": "ted_843809_2026",
       "type": "tender_candidate",
@@ -530,41 +604,6 @@
       }
     },
     {
-      "id": "ted_811661_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | TGA",
-      "deadline": "2027-01-04T23:59:59+01:00",
-      "buyer_or_program": "Saarpfalz-Kreis",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/811661-2026"
-      ],
-      "ted": {
-        "publication_number": "811661-2026",
-        "publication_date": "2026-11-23+01:00",
-        "cpv": [
-          "71000000",
-          "71000000"
-        ]
-      }
-    },
-    {
       "id": "ted_811951_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Leistungen der Objektplanung Gebäude und Innenräume, LPH 1-9 gemäß §§ 33 ff. HOAI, Leistungen der BIM-Gesamtkoordination",
@@ -592,6 +631,41 @@
       ],
       "ted": {
         "publication_number": "811951-2026",
+        "publication_date": "2026-11-23+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
+        ]
+      }
+    },
+    {
+      "id": "ted_811661_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | TGA",
+      "deadline": "2027-01-04T23:59:59+01:00",
+      "buyer_or_program": "Saarpfalz-Kreis",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/811661-2026"
+      ],
+      "ted": {
+        "publication_number": "811661-2026",
         "publication_date": "2026-11-23+01:00",
         "cpv": [
           "71000000",
@@ -866,41 +940,6 @@
       }
     },
     {
-      "id": "ted_791547_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Schulungsseminare – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
-      "deadline": null,
-      "buyer_or_program": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/791547-2026"
-      ],
-      "ted": {
-        "publication_number": "791547-2026",
-        "publication_date": "2026-11-13+01:00",
-        "cpv": [
-          "80522000",
-          "72268000",
-          "80522000",
-          "72268000"
-        ]
-      }
-    },
-    {
       "id": "ted_790188_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Forschungs- und Entwicklungsdienste und zugehörige Beratung – [Ne-Trust] Negative-Trust-Architekturen",
@@ -937,18 +976,15 @@
       }
     },
     {
-      "id": "ted_789259_2026",
+      "id": "ted_791547_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Rahmenvertrag \"Unterstützungs-/Dienstleistungen im Bereich IT-Betriebs-Compliance\"",
-      "deadline": "2026-12-02T23:59:59+01:00",
-      "buyer_or_program": "Landesbetrieb Information und Technik NRW",
+      "headline": "Deutschland – Schulungsseminare – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
+      "deadline": null,
+      "buyer_or_program": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [
-        "CARE / Public Service systems",
-        "GitLaw"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems, GitLaw. Full requirements still need review.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
       "blockers": [
         "Full procurement documents not yet reviewed",
         "Formal suitability, references and value not yet established"
@@ -961,14 +997,16 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/789259-2026"
+        "https://ted.europa.eu/de/notice/-/detail/791547-2026"
       ],
       "ted": {
-        "publication_number": "789259-2026",
-        "publication_date": "2026-11-12+01:00",
+        "publication_number": "791547-2026",
+        "publication_date": "2026-11-13+01:00",
         "cpv": [
-          "72000000",
-          "72000000"
+          "80522000",
+          "72268000",
+          "80522000",
+          "72268000"
         ]
       }
     },
@@ -1004,6 +1042,42 @@
         "cpv": [
           "72200000",
           "72200000"
+        ]
+      }
+    },
+    {
+      "id": "ted_789259_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Rahmenvertrag \"Unterstützungs-/Dienstleistungen im Bereich IT-Betriebs-Compliance\"",
+      "deadline": "2026-12-02T23:59:59+01:00",
+      "buyer_or_program": "Landesbetrieb Information und Technik NRW",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [
+        "CARE / Public Service systems",
+        "GitLaw"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems, GitLaw. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/789259-2026"
+      ],
+      "ted": {
+        "publication_number": "789259-2026",
+        "publication_date": "2026-11-12+01:00",
+        "cpv": [
+          "72000000",
+          "72000000"
         ]
       }
     },
@@ -1077,114 +1151,6 @@
           "16310000",
           "34143000",
           "16310000"
-        ]
-      }
-    },
-    {
-      "id": "ted_771440_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Beihilfen, Unterstützungsleistungen und Zuwendungen – RV Beihilfeabrechnung",
-      "deadline": null,
-      "buyer_or_program": "Max-Planck-Gesellschaft z.F.d.W. Generalverwaltung;",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/771440-2026"
-      ],
-      "ted": {
-        "publication_number": "771440-2026",
-        "publication_date": "2026-11-06+01:00",
-        "cpv": [
-          "75310000",
-          "75310000"
-        ]
-      }
-    },
-    {
-      "id": "ted_773064_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen für Unternehmen: Recht, Marketing, Consulting, Einstellungen, Druck und Sicherheit – Multi-LLM-SaaS-Plattform und KI-Beratung",
-      "deadline": "2026-11-13T23:59:59+01:00",
-      "buyer_or_program": "Hamburg Tourismus GmbH",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 70,
-      "product_matches": [
-        "Digital Worker Factory / OpsPilot",
-        "SafeTrace / Master Proof",
-        "CARE / Public Service systems",
-        "GitLaw"
-      ],
-      "why_fit": "Keyword-level discovery matched Digital Worker Factory / OpsPilot, SafeTrace / Master Proof, CARE / Public Service systems, GitLaw. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/773064-2026"
-      ],
-      "ted": {
-        "publication_number": "773064-2026",
-        "publication_date": "2026-11-06+01:00",
-        "cpv": [
-          "79000000",
-          "72000000",
-          "79000000",
-          "72000000"
-        ]
-      }
-    },
-    {
-      "id": "ted_774263_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Rundfunk- und Fernsehgeräte, Kommunikations- und Fernmeldeanlagen und Zubehör – Modernisierung der Infrastruktur des Videostudios im Multimedialabor am Standort Amberg",
-      "deadline": null,
-      "buyer_or_program": "Ostbayerische Technische Hochschule (OTH) Amberg-Weiden, Standort Amberg",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/774263-2026"
-      ],
-      "ted": {
-        "publication_number": "774263-2026",
-        "publication_date": "2026-11-06+01:00",
-        "cpv": [
-          "32000000",
-          "32000000"
         ]
       }
     }
