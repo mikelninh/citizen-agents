@@ -1,6 +1,6 @@
 # Founder Opportunity Digest
-Generated: 2026-12-08T18:34:01.809Z
-Open: **29** · Qualified: **5** · Automated new: **31** · Partner-route: **0** · Won: **0** · Observed revenue: **€0**
+Generated: 2026-12-09T21:07:55.368Z
+Open: **34** · Qualified: **5** · Automated new: **36** · Partner-route: **0** · Won: **0** · Observed revenue: **€0**
 > Revenue stays €0 until a WON record has award/contract/payment evidence. Automated TED hits are candidates until requirements are reviewed. Candidate partners are leads to qualify, not claims that they will bid.
 ## Deutschland – Forschungs- und Entwicklungsdienste und zugehörige Beratung – [Ne-Trust] Negative-Trust-Architekturen
 **Origin:** TED_AUTOMATED · **Score:** 80/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
@@ -21,43 +21,43 @@ Open: **29** · Qualified: **5** · Automated new: **31** · Partner-route: **0*
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen
-**Origin:** TED_AUTOMATED · **Score:** 70/100 · **Route:** REVIEW · **2d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 70/100 · **Route:** REVIEW · **1d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen
-**Origin:** TED_AUTOMATED · **Score:** 70/100 · **Route:** REVIEW · **2d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 70/100 · **Route:** REVIEW · **1d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | Objektplanung
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **27d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Umbau Werkhalle BBZ Homburg | TGA
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **27d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 8, Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **29d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung HLS, Anlagengruppen 1, 2, 3 und 7, Leistungsphasen 1-9 gemäß §§ 53 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **29d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Tragwerksplanung, LPH 1-6 gemäß §§ 49 ff. HOAI
-**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **29d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 66/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
 **Why fit:** Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
@@ -81,13 +81,13 @@ Open: **29** · Qualified: **5** · Automated new: **31** · Partner-route: **0*
 **Next action:** Open the official TED notice
 **Approval:** required before external action
 ## Deutschland – Unterstützende Dienste für die öffentliche Verwaltung – Projektträgerschaft für die projektgeförderte Forschung zur Reaktorsicherheit sowie zur (verlängerten) Zwischenlagerung und Behandlung hochradioaktiver Abfälle sowie Unterstützung zur Verstärkung der (inter)nationalen Zusammenarbeit in diesen Forschungsgebieten
-**Origin:** TED_AUTOMATED · **Score:** 56/100 · **Route:** REVIEW · **29d left** · **Pipeline:** FOUND
+**Origin:** TED_AUTOMATED · **Score:** 56/100 · **Route:** REVIEW · **28d left** · **Pipeline:** FOUND
 **Why fit:** AI-related German procurement candidate requiring manual qualification.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
 **Approval:** required before external action
-## Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – KI im Secure Software Development Life Cycle (KISDL)
-**Origin:** TED_AUTOMATED · **Score:** 54/100 · **Route:** REVIEW · **no deadline** · **Pipeline:** FOUND
+## Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)
+**Origin:** TED_AUTOMATED · **Score:** 56/100 · **Route:** REVIEW · **33d left** · **Pipeline:** FOUND
 **Why fit:** AI-related German procurement candidate requiring manual qualification.
 **Best proof:** CARE / Public Service systems
 **Next action:** Open the official TED notice
