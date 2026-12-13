@@ -1,7 +1,7 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-12T22:16:06.506Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261112 SORT BY publication-date DESC",
+  "generated_at": "2026-12-13T21:43:36.682Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261113 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
     {
@@ -34,6 +34,39 @@
         "cpv": [
           "48490000",
           "48490000"
+        ]
+      }
+    },
+    {
+      "id": "ted_863477_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Projekt 1023: Prüfkriterien für Reinforcement Learning (RL-Criteria)",
+      "deadline": null,
+      "buyer_or_program": "Bundesamt für Sicherheit in der Informationstechnik",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/863477-2026"
+      ],
+      "ted": {
+        "publication_number": "863477-2026",
+        "publication_date": "2026-12-11+01:00",
+        "cpv": [
+          "72000000",
+          "72000000"
         ]
       }
     },
@@ -102,39 +135,6 @@
         "cpv": [
           "71000000",
           "71000000"
-        ]
-      }
-    },
-    {
-      "id": "ted_863477_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Projekt 1023: Prüfkriterien für Reinforcement Learning (RL-Criteria)",
-      "deadline": null,
-      "buyer_or_program": "Bundesamt für Sicherheit in der Informationstechnik",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/863477-2026"
-      ],
-      "ted": {
-        "publication_number": "863477-2026",
-        "publication_date": "2026-12-11+01:00",
-        "cpv": [
-          "72000000",
-          "72000000"
         ]
       }
     },
@@ -1342,77 +1342,6 @@
           "72268000",
           "80522000",
           "72268000"
-        ]
-      }
-    },
-    {
-      "id": "ted_787822_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Softwareprogrammierung und -beratung – IT-Werkleistungen und IT-Dienstleistungen für das Serviceportal Migration Deutschland (SMD) für das Bundesministerium des Innern",
-      "deadline": null,
-      "buyer_or_program": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/787822-2026"
-      ],
-      "ted": {
-        "publication_number": "787822-2026",
-        "publication_date": "2026-11-12+01:00",
-        "cpv": [
-          "72200000",
-          "72200000"
-        ]
-      }
-    },
-    {
-      "id": "ted_789259_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Rahmenvertrag \"Unterstützungs-/Dienstleistungen im Bereich IT-Betriebs-Compliance\"",
-      "deadline": "2026-12-02T23:59:59+01:00",
-      "buyer_or_program": "Landesbetrieb Information und Technik NRW",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [
-        "CARE / Public Service systems",
-        "GitLaw"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems, GitLaw. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/789259-2026"
-      ],
-      "ted": {
-        "publication_number": "789259-2026",
-        "publication_date": "2026-11-12+01:00",
-        "cpv": [
-          "72000000",
-          "72000000"
         ]
       }
     }
