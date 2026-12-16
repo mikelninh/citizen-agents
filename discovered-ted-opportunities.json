@@ -1,9 +1,112 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-15T01:53:19.196Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261115 SORT BY publication-date DESC",
+  "generated_at": "2026-12-16T02:22:41.055Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261116 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_872710_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Schulungsseminare – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
+      "deadline": null,
+      "buyer_or_program": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/872710-2026"
+      ],
+      "ted": {
+        "publication_number": "872710-2026",
+        "publication_date": "2026-12-16+01:00",
+        "cpv": [
+          "80522000",
+          "72268000",
+          "80522000",
+          "72268000"
+        ]
+      }
+    },
+    {
+      "id": "ted_873088_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Server – KI-System KCCM",
+      "deadline": "2027-01-05T23:59:59+01:00",
+      "buyer_or_program": "Universitätsmedizin Greifswald KöR",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/873088-2026"
+      ],
+      "ted": {
+        "publication_number": "873088-2026",
+        "publication_date": "2026-12-16+01:00",
+        "cpv": [
+          "48820000",
+          "48820000"
+        ]
+      }
+    },
+    {
+      "id": "ted_873044_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+      "deadline": "2027-01-08T23:59:00+01:00",
+      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [
+        "GitLaw"
+      ],
+      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/873044-2026"
+      ],
+      "ted": {
+        "publication_number": "873044-2026",
+        "publication_date": "2026-12-16+01:00",
+        "cpv": [
+          "79140000",
+          "79140000"
+        ]
+      }
+    },
     {
       "id": "ted_868836_2026",
       "type": "tender_candidate",
@@ -308,41 +411,6 @@
       }
     },
     {
-      "id": "ted_856662_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
-      "deadline": null,
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
-      ],
-      "ted": {
-        "publication_number": "856662-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "38000000",
-          "38622000",
-          "38000000",
-          "38622000"
-        ]
-      }
-    },
-    {
       "id": "ted_856738_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Beschaffung und Integration eines mandantenfähigen KI-Stacks",
@@ -394,6 +462,41 @@
           "72263000",
           "72310000",
           "72514000"
+        ]
+      }
+    },
+    {
+      "id": "ted_856662_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
+      "deadline": null,
+      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+      ],
+      "ted": {
+        "publication_number": "856662-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "38000000",
+          "38622000",
+          "38000000",
+          "38622000"
         ]
       }
     },
@@ -1139,41 +1242,6 @@
       }
     },
     {
-      "id": "ted_807412_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Schulungsseminare – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
-      "deadline": null,
-      "buyer_or_program": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/807412-2026"
-      ],
-      "ted": {
-        "publication_number": "807412-2026",
-        "publication_date": "2026-11-20+01:00",
-        "cpv": [
-          "80522000",
-          "72268000",
-          "80522000",
-          "72268000"
-        ]
-      }
-    },
-    {
       "id": "ted_810275_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Entwicklung von kundenspezifischer Software – KI-Agenten für das Bauwesen und Building Information Modeling",
@@ -1214,6 +1282,41 @@
           "72263000",
           "72267100",
           "73000000"
+        ]
+      }
+    },
+    {
+      "id": "ted_807412_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Schulungsseminare – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
+      "deadline": null,
+      "buyer_or_program": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/807412-2026"
+      ],
+      "ted": {
+        "publication_number": "807412-2026",
+        "publication_date": "2026-11-20+01:00",
+        "cpv": [
+          "80522000",
+          "72268000",
+          "80522000",
+          "72268000"
         ]
       }
     },
