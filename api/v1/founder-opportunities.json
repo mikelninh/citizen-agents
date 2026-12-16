@@ -1,8 +1,8 @@
 {
   "schema_version": "citizen-founder-opportunity-api/1.0",
-  "generated_at": "2026-12-16T02:22:41.531Z",
+  "generated_at": "2026-12-16T17:17:23.836Z",
   "discovery": {
-    "ted_generated_at": "2026-12-16T02:22:41.055Z",
+    "ted_generated_at": "2026-12-16T17:17:23.344Z",
     "ted_query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261116 SORT BY publication-date DESC"
   },
   "profile": {
@@ -759,7 +759,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 22
+          "days": 21
         },
         "proof_matches": [
           {
@@ -987,7 +987,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 22
+          "days": 21
         },
         "proof_matches": [
           {
@@ -1215,7 +1215,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 22
+          "days": 21
         },
         "proof_matches": [
           {
@@ -1443,7 +1443,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 22
+          "days": 21
         },
         "proof_matches": [
           {
@@ -2354,7 +2354,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 22
+          "days": 21
         },
         "proof_matches": [
           {
@@ -3470,7 +3470,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "SOON",
-          "days": 13
+          "days": 12
         },
         "proof_matches": [
           {
@@ -8404,7 +8404,7 @@
         "route": "PARTNER_FIRST",
         "deadline": {
           "state": "EXPIRED",
-          "days": -84
+          "days": -85
         },
         "proof_matches": [
           {
@@ -9004,7 +9004,7 @@
         "route": "CONSORTIUM_PARTNER",
         "deadline": {
           "state": "EXPIRED",
-          "days": -91
+          "days": -92
         },
         "proof_matches": [
           {
@@ -9225,7 +9225,7 @@
         "route": "MONITOR_NEXT_ROUND",
         "deadline": {
           "state": "EXPIRED",
-          "days": -113
+          "days": -114
         },
         "proof_matches": [
           {
@@ -9646,7 +9646,7 @@
         "route": "CONSORTIUM_PARTNER",
         "deadline": {
           "state": "EXPIRED",
-          "days": -83
+          "days": -84
         },
         "proof_matches": [
           {

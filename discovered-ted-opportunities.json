@@ -1,6 +1,6 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-16T02:22:41.055Z",
+  "generated_at": "2026-12-16T17:17:23.344Z",
   "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261116 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
@@ -534,41 +534,6 @@
       }
     },
     {
-      "id": "ted_854355_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
-      "deadline": "2027-01-10T23:59:00+01:00",
-      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
-      ],
-      "ted": {
-        "publication_number": "854355-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "79416000",
-          "79416200",
-          "79416000",
-          "79416200"
-        ]
-      }
-    },
-    {
       "id": "ted_855272_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Zentralrechner – Universität zu Köln - HPC-Cluster.NRW - Basiscluster 2 -",
@@ -608,6 +573,41 @@
           "30211300",
           "30211400",
           "30211500"
+        ]
+      }
+    },
+    {
+      "id": "ted_854355_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
+      "deadline": "2027-01-10T23:59:00+01:00",
+      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
+      ],
+      "ted": {
+        "publication_number": "854355-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "79416000",
+          "79416200",
+          "79416000",
+          "79416200"
         ]
       }
     },
