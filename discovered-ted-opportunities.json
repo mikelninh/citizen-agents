@@ -1,9 +1,118 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-16T17:17:23.344Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261116 SORT BY publication-date DESC",
+  "generated_at": "2026-12-17T13:12:02.239Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261117 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_876089_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
+      "deadline": "2027-01-21T23:59:00+01:00",
+      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/876089-2026"
+      ],
+      "ted": {
+        "publication_number": "876089-2026",
+        "publication_date": "2026-12-17+01:00",
+        "cpv": [
+          "79416000",
+          "79416200",
+          "79416000",
+          "79416200"
+        ]
+      }
+    },
+    {
+      "id": "ted_878951_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Multimediaausrüstung – AV Technik - audiovisuelle Medientechnik",
+      "deadline": "2027-01-18T12:00:00+01:00",
+      "buyer_or_program": "Stadt Rosenheim",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/878951-2026"
+      ],
+      "ted": {
+        "publication_number": "878951-2026",
+        "publication_date": "2026-12-17+01:00",
+        "cpv": [
+          "32322000",
+          "32322000"
+        ]
+      }
+    },
+    {
+      "id": "ted_876627_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Entwicklung von branchenspezifischer Software – gd.KI Entwicklungsleistungen",
+      "deadline": null,
+      "buyer_or_program": "govdigital eG",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/876627-2026"
+      ],
+      "ted": {
+        "publication_number": "876627-2026",
+        "publication_date": "2026-12-17+01:00",
+        "cpv": [
+          "72212100",
+          "72212211",
+          "72230000",
+          "72254100",
+          "72212100",
+          "72212211",
+          "72230000",
+          "72254100"
+        ]
+      }
+    },
     {
       "id": "ted_872710_2026",
       "type": "tender_candidate",
@@ -411,6 +520,41 @@
       }
     },
     {
+      "id": "ted_856662_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
+      "deadline": null,
+      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+      ],
+      "ted": {
+        "publication_number": "856662-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "38000000",
+          "38622000",
+          "38000000",
+          "38622000"
+        ]
+      }
+    },
+    {
       "id": "ted_856738_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Beschaffung und Integration eines mandantenfähigen KI-Stacks",
@@ -466,13 +610,13 @@
       }
     },
     {
-      "id": "ted_856662_2026",
+      "id": "ted_854355_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
-      "deadline": null,
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
+      "deadline": "2027-01-10T23:59:00+01:00",
+      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
+      "fit_score": 58,
       "product_matches": [],
       "why_fit": "AI-related German procurement candidate requiring manual qualification.",
       "blockers": [
@@ -487,16 +631,16 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
       ],
       "ted": {
-        "publication_number": "856662-2026",
+        "publication_number": "854355-2026",
         "publication_date": "2026-12-09+01:00",
         "cpv": [
-          "38000000",
-          "38622000",
-          "38000000",
-          "38622000"
+          "79416000",
+          "79416200",
+          "79416000",
+          "79416200"
         ]
       }
     },
@@ -573,41 +717,6 @@
           "30211300",
           "30211400",
           "30211500"
-        ]
-      }
-    },
-    {
-      "id": "ted_854355_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
-      "deadline": "2027-01-10T23:59:00+01:00",
-      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
-      ],
-      "ted": {
-        "publication_number": "854355-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "79416000",
-          "79416200",
-          "79416000",
-          "79416200"
         ]
       }
     },
@@ -922,48 +1031,6 @@
         "cpv": [
           "72212000",
           "72212000"
-        ]
-      }
-    },
-    {
-      "id": "ted_829027_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen",
-      "deadline": "2026-12-09T23:59:59+01:00",
-      "buyer_or_program": "AOK NordWest",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/829027-2026"
-      ],
-      "ted": {
-        "publication_number": "829027-2026",
-        "publication_date": "2026-11-30+01:00",
-        "cpv": [
-          "79400000",
-          "72000000",
-          "72224000",
-          "79400000",
-          "72000000",
-          "72224000",
-          "72224000",
-          "72224000",
-          "72000000"
         ]
       }
     },
@@ -1382,48 +1449,6 @@
         "publication_date": "2026-11-18+01:00",
         "cpv": [
           "72000000",
-          "72000000"
-        ]
-      }
-    },
-    {
-      "id": "ted_794059_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Unternehmens- und Managementberatung und zugehörige Dienste – Rahmenvereinbarung zur strategischen Beratung und IT-Dienstleistungen",
-      "deadline": "2026-12-09T23:59:59+01:00",
-      "buyer_or_program": "AOK NordWest",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/794059-2026"
-      ],
-      "ted": {
-        "publication_number": "794059-2026",
-        "publication_date": "2026-11-16+01:00",
-        "cpv": [
-          "79400000",
-          "72000000",
-          "72224000",
-          "79400000",
-          "72000000",
-          "72224000",
-          "72224000",
-          "72224000",
           "72000000"
         ]
       }
