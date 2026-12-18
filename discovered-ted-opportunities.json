@@ -1,9 +1,151 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-17T13:12:02.239Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261117 SORT BY publication-date DESC",
+  "generated_at": "2026-12-18T12:51:36.727Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261118 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_884018_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Leistungen der Objektplanung Gebäude und Innenräume, LPH 1-9 gemäß §§ 33 ff. HOAI, Leistungen der BIM-Gesamtkoordination",
+      "deadline": null,
+      "buyer_or_program": "Staatliches Bauamt Krumbach",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/884018-2026"
+      ],
+      "ted": {
+        "publication_number": "884018-2026",
+        "publication_date": "2026-12-18+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
+        ]
+      }
+    },
+    {
+      "id": "ted_880206_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Rechnungslegung und -prüfung – 267. Prüfung Kommunales Gebietsrechenzentrum II",
+      "deadline": null,
+      "buyer_or_program": "Hessischer Rechnungshof - Überörtliche Prüfung kommunaler Körperschaften",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [
+        "PrüfPilot"
+      ],
+      "why_fit": "Keyword-level discovery matched PrüfPilot. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/880206-2026"
+      ],
+      "ted": {
+        "publication_number": "880206-2026",
+        "publication_date": "2026-12-18+01:00",
+        "cpv": [
+          "79210000",
+          "79210000"
+        ]
+      }
+    },
+    {
+      "id": "ted_880601_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Server – GPU-Serversystem",
+      "deadline": null,
+      "buyer_or_program": "Universität Koblenz",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/880601-2026"
+      ],
+      "ted": {
+        "publication_number": "880601-2026",
+        "publication_date": "2026-12-18+01:00",
+        "cpv": [
+          "48820000",
+          "48822000",
+          "48820000",
+          "48822000"
+        ]
+      }
+    },
+    {
+      "id": "ted_883442_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Entwicklung von kundenspezifischer Software – Vergabebekanntmachung: Entwicklung und Implementierung KI-gestützter Besucherguide",
+      "deadline": null,
+      "buyer_or_program": "Westfälischer Zoologischer Garten Münster GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/883442-2026"
+      ],
+      "ted": {
+        "publication_number": "883442-2026",
+        "publication_date": "2026-12-18+01:00",
+        "cpv": [
+          "72230000",
+          "72263000",
+          "72253200",
+          "72230000",
+          "72263000",
+          "72253200"
+        ]
+      }
+    },
     {
       "id": "ted_876089_2026",
       "type": "tender_candidate",
@@ -520,41 +662,6 @@
       }
     },
     {
-      "id": "ted_856662_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
-      "deadline": null,
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
-      ],
-      "ted": {
-        "publication_number": "856662-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "38000000",
-          "38622000",
-          "38000000",
-          "38622000"
-        ]
-      }
-    },
-    {
       "id": "ted_856738_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Beschaffung und Integration eines mandantenfähigen KI-Stacks",
@@ -606,6 +713,41 @@
           "72263000",
           "72310000",
           "72514000"
+        ]
+      }
+    },
+    {
+      "id": "ted_856662_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
+      "deadline": null,
+      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+      ],
+      "ted": {
+        "publication_number": "856662-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "38000000",
+          "38622000",
+          "38000000",
+          "38622000"
         ]
       }
     },
