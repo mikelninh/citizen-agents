@@ -1,7 +1,7 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-19T12:16:27.500Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261119 SORT BY publication-date DESC",
+  "generated_at": "2026-12-20T12:24:25.649Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261120 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
     {
@@ -40,41 +40,6 @@
       }
     },
     {
-      "id": "ted_880601_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Server – GPU-Serversystem",
-      "deadline": null,
-      "buyer_or_program": "Universität Koblenz",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/880601-2026"
-      ],
-      "ted": {
-        "publication_number": "880601-2026",
-        "publication_date": "2026-12-18+01:00",
-        "cpv": [
-          "48820000",
-          "48822000",
-          "48820000",
-          "48822000"
-        ]
-      }
-    },
-    {
       "id": "ted_880206_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Rechnungslegung und -prüfung – 267. Prüfung Kommunales Gebietsrechenzentrum II",
@@ -106,6 +71,41 @@
         "cpv": [
           "79210000",
           "79210000"
+        ]
+      }
+    },
+    {
+      "id": "ted_880601_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Server – GPU-Serversystem",
+      "deadline": null,
+      "buyer_or_program": "Universität Koblenz",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/880601-2026"
+      ],
+      "ted": {
+        "publication_number": "880601-2026",
+        "publication_date": "2026-12-18+01:00",
+        "cpv": [
+          "48820000",
+          "48822000",
+          "48820000",
+          "48822000"
         ]
       }
     },
@@ -147,6 +147,39 @@
       }
     },
     {
+      "id": "ted_878951_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Multimediaausrüstung – AV Technik - audiovisuelle Medientechnik",
+      "deadline": "2027-01-18T12:00:00+01:00",
+      "buyer_or_program": "Stadt Rosenheim",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/878951-2026"
+      ],
+      "ted": {
+        "publication_number": "878951-2026",
+        "publication_date": "2026-12-17+01:00",
+        "cpv": [
+          "32322000",
+          "32322000"
+        ]
+      }
+    },
+    {
       "id": "ted_876089_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
@@ -178,39 +211,6 @@
           "79416200",
           "79416000",
           "79416200"
-        ]
-      }
-    },
-    {
-      "id": "ted_878951_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Multimediaausrüstung – AV Technik - audiovisuelle Medientechnik",
-      "deadline": "2027-01-18T12:00:00+01:00",
-      "buyer_or_program": "Stadt Rosenheim",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/878951-2026"
-      ],
-      "ted": {
-        "publication_number": "878951-2026",
-        "publication_date": "2026-12-17+01:00",
-        "cpv": [
-          "32322000",
-          "32322000"
         ]
       }
     },
@@ -427,39 +427,6 @@
       }
     },
     {
-      "id": "ted_865243_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Softwareprogrammierung und -beratung – Rahmenvertrag über die Weiterentwicklung der KI-Plattform",
-      "deadline": null,
-      "buyer_or_program": "Stadtwerke Leipzig GmbH",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/865243-2026"
-      ],
-      "ted": {
-        "publication_number": "865243-2026",
-        "publication_date": "2026-12-14+01:00",
-        "cpv": [
-          "72200000",
-          "72200000"
-        ]
-      }
-    },
-    {
       "id": "ted_866184_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Systemunterstützung – ePA-Aktensystem",
@@ -489,6 +456,39 @@
         "cpv": [
           "72253200",
           "72253200"
+        ]
+      }
+    },
+    {
+      "id": "ted_865243_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Softwareprogrammierung und -beratung – Rahmenvertrag über die Weiterentwicklung der KI-Plattform",
+      "deadline": null,
+      "buyer_or_program": "Stadtwerke Leipzig GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/865243-2026"
+      ],
+      "ted": {
+        "publication_number": "865243-2026",
+        "publication_date": "2026-12-14+01:00",
+        "cpv": [
+          "72200000",
+          "72200000"
         ]
       }
     },
@@ -662,6 +662,41 @@
       }
     },
     {
+      "id": "ted_854355_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
+      "deadline": "2027-01-10T23:59:00+01:00",
+      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
+      ],
+      "ted": {
+        "publication_number": "854355-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "79416000",
+          "79416200",
+          "79416000",
+          "79416200"
+        ]
+      }
+    },
+    {
       "id": "ted_856662_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
@@ -748,41 +783,6 @@
           "72263000",
           "72310000",
           "72514000"
-        ]
-      }
-    },
-    {
-      "id": "ted_854355_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
-      "deadline": "2027-01-10T23:59:00+01:00",
-      "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/854355-2026"
-      ],
-      "ted": {
-        "publication_number": "854355-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "79416000",
-          "79416200",
-          "79416000",
-          "79416200"
         ]
       }
     },
@@ -1526,39 +1526,6 @@
           "72268000",
           "80522000",
           "72268000"
-        ]
-      }
-    },
-    {
-      "id": "ted_806861_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Systemunterstützung – ePA-Aktensystem",
-      "deadline": null,
-      "buyer_or_program": "BARMER",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/806861-2026"
-      ],
-      "ted": {
-        "publication_number": "806861-2026",
-        "publication_date": "2026-11-19+01:00",
-        "cpv": [
-          "72253200",
-          "72253200"
         ]
       }
     }
