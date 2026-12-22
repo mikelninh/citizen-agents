@@ -1,9 +1,75 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-21T15:30:01.034Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261121 SORT BY publication-date DESC",
+  "generated_at": "2026-12-22T14:07:45.295Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261122 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_893285_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Softwareprogrammierung und -beratung – Rahmenvertrag über die Weiterentwicklung der KI-Plattform",
+      "deadline": null,
+      "buyer_or_program": "Stadtwerke Leipzig GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/893285-2026"
+      ],
+      "ted": {
+        "publication_number": "893285-2026",
+        "publication_date": "2026-12-22+01:00",
+        "cpv": [
+          "72200000",
+          "72200000"
+        ]
+      }
+    },
+    {
+      "id": "ted_891991_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Softwarepaket für die Webseitenbearbeitung – Software für die Webanalyse, Qualitätssicherung und Optimierung der Barrierefreiheit von Webseiten für die Landesverwaltung Mecklenburg-Vorpommern",
+      "deadline": null,
+      "buyer_or_program": "Büro kooperatives E-Government Mecklenburg-Vorpommern c/o Ministerium für Finanzen und Digitalisierung",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/891991-2026"
+      ],
+      "ted": {
+        "publication_number": "891991-2026",
+        "publication_date": "2026-12-22+01:00",
+        "cpv": [
+          "48224000",
+          "48224000"
+        ]
+      }
+    },
     {
       "id": "ted_886770_2026",
       "type": "tender_candidate",
@@ -460,39 +526,6 @@
         "cpv": [
           "39180000",
           "39180000"
-        ]
-      }
-    },
-    {
-      "id": "ted_866184_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Systemunterstützung – ePA-Aktensystem",
-      "deadline": null,
-      "buyer_or_program": "BARMER",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/866184-2026"
-      ],
-      "ted": {
-        "publication_number": "866184-2026",
-        "publication_date": "2026-12-14+01:00",
-        "cpv": [
-          "72253200",
-          "72253200"
         ]
       }
     },
