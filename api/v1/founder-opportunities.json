@@ -1,9 +1,9 @@
 {
   "schema_version": "citizen-founder-opportunity-api/1.0",
-  "generated_at": "2026-12-22T14:07:45.735Z",
+  "generated_at": "2026-12-23T13:53:45.562Z",
   "discovery": {
-    "ted_generated_at": "2026-12-22T14:07:45.295Z",
-    "ted_query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261122 SORT BY publication-date DESC"
+    "ted_generated_at": "2026-12-23T13:53:45.052Z",
+    "ted_query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261123 SORT BY publication-date DESC"
   },
   "profile": {
     "name": "Citizen Agents / Michael Ninh",
@@ -18,10 +18,10 @@
     ]
   },
   "metrics": {
-    "scanned": 50,
+    "scanned": 55,
     "curated": 7,
-    "automated_new_candidates": 43,
-    "open": 42,
+    "automated_new_candidates": 48,
+    "open": 47,
     "qualified": 0,
     "partner_route": 0,
     "action_ready": 0,
@@ -72,7 +72,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "SOON",
-          "days": 14
+          "days": 13
         },
         "proof_matches": [
           {
@@ -300,7 +300,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "SOON",
-          "days": 14
+          "days": 13
         },
         "proof_matches": [
           {
@@ -523,12 +523,12 @@
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
         "opportunity_id": "ted_858093_2026",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "qualified": false,
         "route": "REVIEW",
         "deadline": {
-          "state": "OPEN",
-          "days": 15
+          "state": "SOON",
+          "days": 14
         },
         "proof_matches": [
           {
@@ -625,10 +625,10 @@
         "opportunity_id": "ted_858093_2026",
         "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Objektplanung Freianlagen, Leistungsphasen 1-9 gemäß §§ 38 ff. HOAI",
         "route": "REVIEW",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "deadline": "2027-01-06T10:00:00+01:00",
         "buyer_or_program": "Staatliches Bauamt Krumbach",
-        "why_now": "Opportunity is open.",
+        "why_now": "Deadline is within fourteen days.",
         "matching_proofs": [
           {
             "id": "care-public-service",
@@ -751,12 +751,12 @@
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
         "opportunity_id": "ted_840815_2026",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "qualified": false,
         "route": "REVIEW",
         "deadline": {
-          "state": "OPEN",
-          "days": 15
+          "state": "SOON",
+          "days": 14
         },
         "proof_matches": [
           {
@@ -853,10 +853,10 @@
         "opportunity_id": "ted_840815_2026",
         "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 8, Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI",
         "route": "REVIEW",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "deadline": "2027-01-06T10:00:00+01:00",
         "buyer_or_program": "Staatliches Bauamt Krumbach",
-        "why_now": "Opportunity is open.",
+        "why_now": "Deadline is within fourteen days.",
         "matching_proofs": [
           {
             "id": "care-public-service",
@@ -979,12 +979,12 @@
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
         "opportunity_id": "ted_841216_2026",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "qualified": false,
         "route": "REVIEW",
         "deadline": {
-          "state": "OPEN",
-          "days": 15
+          "state": "SOON",
+          "days": 14
         },
         "proof_matches": [
           {
@@ -1081,10 +1081,10 @@
         "opportunity_id": "ted_841216_2026",
         "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung HLS, Anlagengruppen 1, 2, 3 und 7, Leistungsphasen 1-9 gemäß §§ 53 ff. HOAI",
         "route": "REVIEW",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "deadline": "2027-01-06T10:00:00+01:00",
         "buyer_or_program": "Staatliches Bauamt Krumbach",
-        "why_now": "Opportunity is open.",
+        "why_now": "Deadline is within fourteen days.",
         "matching_proofs": [
           {
             "id": "care-public-service",
@@ -1207,12 +1207,12 @@
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
         "opportunity_id": "ted_827775_2026",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "qualified": false,
         "route": "REVIEW",
         "deadline": {
-          "state": "OPEN",
-          "days": 15
+          "state": "SOON",
+          "days": 14
         },
         "proof_matches": [
           {
@@ -1309,10 +1309,10 @@
         "opportunity_id": "ted_827775_2026",
         "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Tragwerksplanung, LPH 1-6 gemäß §§ 49 ff. HOAI",
         "route": "REVIEW",
-        "qualification_score": 66,
+        "qualification_score": 68,
         "deadline": "2027-01-06T10:00:00+01:00",
         "buyer_or_program": "Staatliches Bauamt Krumbach",
-        "why_now": "Opportunity is open.",
+        "why_now": "Deadline is within fourteen days.",
         "matching_proofs": [
           {
             "id": "care-public-service",
@@ -1442,7 +1442,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 25
+          "days": 24
         },
         "proof_matches": [
           {
@@ -1619,6 +1619,473 @@
       "candidate_partners": [],
       "pipeline": {
         "opportunity_id": "ted_886770_2026",
+        "status": "FOUND",
+        "decision": "PENDING",
+        "next_action": "Open the official TED notice",
+        "outcome_revenue_eur": null,
+        "outcome_evidence": null
+      }
+    },
+    {
+      "id": "ted_896835_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Verfassern – Rahmenvertrag Erstellung von DAAD-Veröffentlichungen (Print-, Online- und Multimedia): Konzeption, Redaktion, Gestaltung, Lektorat, Übersetzung, Satz etc.",
+      "deadline": null,
+      "buyer_or_program": "Deutscher Akademischer Austauschdienst e. V.",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896835-2026"
+      ],
+      "ted": {
+        "publication_number": "896835-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "92312210",
+          "79822500",
+          "92110000",
+          "92312210",
+          "79822500",
+          "92110000"
+        ]
+      },
+      "discovery_origin": "TED_AUTOMATED",
+      "qualification": {
+        "opportunity_id": "ted_896835_2026",
+        "qualification_score": 65,
+        "qualified": false,
+        "route": "REVIEW",
+        "deadline": {
+          "state": "NO_DEADLINE",
+          "days": null
+        },
+        "proof_matches": [
+          {
+            "proof_id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 88,
+            "hits": [
+              "care",
+              "public",
+              "service",
+              "systems",
+              "eligibility",
+              "approval"
+            ],
+            "readiness": "WORKING_PROTOTYPES·PROD_SHADOW_PILOT_ONLY",
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "proof_id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "proof_id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "proof_id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "hits": [
+              "review",
+              "public"
+            ],
+            "readiness": "WORKING_DOCUMENT_AI_PROOF·PROD_CONTROLLED_PRODUCTION_CANDIDATE",
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "revenue_eur": null,
+        "revenue_claimed": false,
+        "truth_boundary": {
+          "fit_is_not_formal_eligibility": true,
+          "programme_or_tender_value_is_not_revenue": true,
+          "external_action_requires_human_approval": true
+        }
+      },
+      "action_pack_v1": {
+        "schema_version": "citizen-opportunity-action-pack/1.0",
+        "opportunity_id": "ted_896835_2026",
+        "headline": "Deutschland – Dienstleistungen von Verfassern – Rahmenvertrag Erstellung von DAAD-Veröffentlichungen (Print-, Online- und Multimedia): Konzeption, Redaktion, Gestaltung, Lektorat, Übersetzung, Satz etc.",
+        "route": "REVIEW",
+        "qualification_score": 65,
+        "deadline": null,
+        "buyer_or_program": "Deutscher Akademischer Austauschdienst e. V.",
+        "why_now": "Opportunity is open.",
+        "matching_proofs": [
+          {
+            "id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 88,
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "blockers": [
+          "Full procurement documents not yet reviewed",
+          "Formal suitability, references and value not yet established"
+        ],
+        "steps": [
+          "Open the official TED notice",
+          "Check scope, deadline, eligibility and references",
+          "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+          "Only after approval: prepare submission or partner outreach"
+        ],
+        "next_action": "Open the official TED notice",
+        "approval_gate": {
+          "required": true,
+          "reason": "Any external submission, outreach, bid or commitment is consequential."
+        },
+        "revenue_eur": null,
+        "truth_boundary": "No revenue is recorded until a contract, award or payment is evidenced."
+      },
+      "candidate_partners": [],
+      "pipeline": {
+        "opportunity_id": "ted_896835_2026",
+        "status": "FOUND",
+        "decision": "PENDING",
+        "next_action": "Open the official TED notice",
+        "outcome_revenue_eur": null,
+        "outcome_evidence": null
+      }
+    },
+    {
+      "id": "ted_898027_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Unternehmens- und Managementberatung – Vergabeverfahren der Thüga AG - Guppenrahmenvereinbarungen Beratungsleistungen",
+      "deadline": null,
+      "buyer_or_program": "Thüga Aktiengesellschaft",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/898027-2026"
+      ],
+      "ted": {
+        "publication_number": "898027-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "79410000",
+          "79410000",
+          "79410000",
+          "79410000",
+          "79411000",
+          "71300000",
+          "71310000",
+          "71541000",
+          "72220000",
+          "79417000",
+          "79411000"
+        ]
+      },
+      "discovery_origin": "TED_AUTOMATED",
+      "qualification": {
+        "opportunity_id": "ted_898027_2026",
+        "qualification_score": 65,
+        "qualified": false,
+        "route": "REVIEW",
+        "deadline": {
+          "state": "NO_DEADLINE",
+          "days": null
+        },
+        "proof_matches": [
+          {
+            "proof_id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 88,
+            "hits": [
+              "care",
+              "public",
+              "service",
+              "systems",
+              "eligibility",
+              "approval"
+            ],
+            "readiness": "WORKING_PROTOTYPES·PROD_SHADOW_PILOT_ONLY",
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "proof_id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "proof_id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "proof_id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "hits": [
+              "review",
+              "public"
+            ],
+            "readiness": "WORKING_DOCUMENT_AI_PROOF·PROD_CONTROLLED_PRODUCTION_CANDIDATE",
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "revenue_eur": null,
+        "revenue_claimed": false,
+        "truth_boundary": {
+          "fit_is_not_formal_eligibility": true,
+          "programme_or_tender_value_is_not_revenue": true,
+          "external_action_requires_human_approval": true
+        }
+      },
+      "action_pack_v1": {
+        "schema_version": "citizen-opportunity-action-pack/1.0",
+        "opportunity_id": "ted_898027_2026",
+        "headline": "Deutschland – Unternehmens- und Managementberatung – Vergabeverfahren der Thüga AG - Guppenrahmenvereinbarungen Beratungsleistungen",
+        "route": "REVIEW",
+        "qualification_score": 65,
+        "deadline": null,
+        "buyer_or_program": "Thüga Aktiengesellschaft",
+        "why_now": "Opportunity is open.",
+        "matching_proofs": [
+          {
+            "id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 88,
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "blockers": [
+          "Full procurement documents not yet reviewed",
+          "Formal suitability, references and value not yet established"
+        ],
+        "steps": [
+          "Open the official TED notice",
+          "Check scope, deadline, eligibility and references",
+          "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+          "Only after approval: prepare submission or partner outreach"
+        ],
+        "next_action": "Open the official TED notice",
+        "approval_gate": {
+          "required": true,
+          "reason": "Any external submission, outreach, bid or commitment is consequential."
+        },
+        "revenue_eur": null,
+        "truth_boundary": "No revenue is recorded until a contract, award or payment is evidenced."
+      },
+      "candidate_partners": [],
+      "pipeline": {
+        "opportunity_id": "ted_898027_2026",
         "status": "FOUND",
         "decision": "PENDING",
         "next_action": "Open the official TED notice",
@@ -2770,6 +3237,231 @@
       }
     },
     {
+      "id": "ted_896896_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+      "deadline": "2027-01-08T23:59:00+01:00",
+      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [
+        "GitLaw"
+      ],
+      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
+      ],
+      "ted": {
+        "publication_number": "896896-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "79140000",
+          "79140000"
+        ]
+      },
+      "discovery_origin": "TED_AUTOMATED",
+      "qualification": {
+        "opportunity_id": "ted_896896_2026",
+        "qualification_score": 64,
+        "qualified": false,
+        "route": "REVIEW",
+        "deadline": {
+          "state": "OPEN",
+          "days": 17
+        },
+        "proof_matches": [
+          {
+            "proof_id": "gitlaw",
+            "name": "GitLaw",
+            "score": 64,
+            "hits": [
+              "gitlaw",
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "proof_id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "hits": [
+              "public",
+              "eligibility",
+              "approval"
+            ],
+            "readiness": "WORKING_PROTOTYPES·PROD_SHADOW_PILOT_ONLY",
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "proof_id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "proof_id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "hits": [
+              "review",
+              "public"
+            ],
+            "readiness": "WORKING_DOCUMENT_AI_PROOF·PROD_CONTROLLED_PRODUCTION_CANDIDATE",
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "revenue_eur": null,
+        "revenue_claimed": false,
+        "truth_boundary": {
+          "fit_is_not_formal_eligibility": true,
+          "programme_or_tender_value_is_not_revenue": true,
+          "external_action_requires_human_approval": true
+        }
+      },
+      "action_pack_v1": {
+        "schema_version": "citizen-opportunity-action-pack/1.0",
+        "opportunity_id": "ted_896896_2026",
+        "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+        "route": "REVIEW",
+        "qualification_score": 64,
+        "deadline": "2027-01-08T23:59:00+01:00",
+        "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+        "why_now": "Opportunity is open.",
+        "matching_proofs": [
+          {
+            "id": "gitlaw",
+            "name": "GitLaw",
+            "score": 64,
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "blockers": [
+          "Full procurement documents not yet reviewed",
+          "Formal suitability, references and value not yet established"
+        ],
+        "steps": [
+          "Open the official TED notice",
+          "Check scope, deadline, eligibility and references",
+          "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+          "Only after approval: prepare submission or partner outreach"
+        ],
+        "next_action": "Open the official TED notice",
+        "approval_gate": {
+          "required": true,
+          "reason": "Any external submission, outreach, bid or commitment is consequential."
+        },
+        "revenue_eur": null,
+        "truth_boundary": "No revenue is recorded until a contract, award or payment is evidenced."
+      },
+      "candidate_partners": [],
+      "pipeline": {
+        "opportunity_id": "ted_896896_2026",
+        "status": "FOUND",
+        "decision": "PENDING",
+        "next_action": "Open the official TED notice",
+        "outcome_revenue_eur": null,
+        "outcome_evidence": null
+      }
+    },
+    {
       "id": "ted_873044_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
@@ -2811,7 +3503,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 18
+          "days": 17
         },
         "proof_matches": [
           {
@@ -3033,12 +3725,12 @@
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
         "opportunity_id": "ted_838729_2026",
-        "qualification_score": 56,
+        "qualification_score": 57,
         "qualified": false,
         "route": "REVIEW",
         "deadline": {
-          "state": "OPEN",
-          "days": 15
+          "state": "SOON",
+          "days": 14
         },
         "proof_matches": [
           {
@@ -3131,10 +3823,10 @@
         "opportunity_id": "ted_838729_2026",
         "headline": "Deutschland – Unterstützende Dienste für die öffentliche Verwaltung – Projektträgerschaft für die projektgeförderte Forschung zur Reaktorsicherheit sowie zur (verlängerten) Zwischenlagerung und Behandlung hochradioaktiver Abfälle sowie Unterstützung zur Verstärkung der (inter)nationalen Zusammenarbeit in diesen Forschungsgebieten",
         "route": "REVIEW",
-        "qualification_score": 56,
+        "qualification_score": 57,
         "deadline": "2027-01-06T10:00:00+01:00",
         "buyer_or_program": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
-        "why_now": "Opportunity is open.",
+        "why_now": "Deadline is within fourteen days.",
         "matching_proofs": [
           {
             "id": "care-public-service",
@@ -3221,6 +3913,238 @@
       }
     },
     {
+      "id": "ted_896254_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
+      "deadline": null,
+      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CareOS"
+      ],
+      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
+      ],
+      "ted": {
+        "publication_number": "896254-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000",
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000"
+        ]
+      },
+      "discovery_origin": "TED_AUTOMATED",
+      "qualification": {
+        "opportunity_id": "ted_896254_2026",
+        "qualification_score": 57,
+        "qualified": false,
+        "route": "REVIEW",
+        "deadline": {
+          "state": "NO_DEADLINE",
+          "days": null
+        },
+        "proof_matches": [
+          {
+            "proof_id": "careos",
+            "name": "CareOS",
+            "score": 56,
+            "hits": [
+              "careos",
+              "review"
+            ],
+            "readiness": "WORKING_SYNTHETIC_PROTOTYPE·PROD_BLOCKED_FOR_PRODUCTION",
+            "evidence": [
+              "https://github.com/mikelninh/care-os",
+              "https://mikelninh.github.io/careos/"
+            ],
+            "limitations": [
+              "synthetic/deidentified research only",
+              "not for clinical use",
+              "production G1 is explicitly blocked",
+              "real clinical and hospital evidence required"
+            ]
+          },
+          {
+            "proof_id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "hits": [
+              "public",
+              "eligibility",
+              "approval"
+            ],
+            "readiness": "WORKING_PROTOTYPES·PROD_SHADOW_PILOT_ONLY",
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "proof_id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "proof_id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          }
+        ],
+        "revenue_eur": null,
+        "revenue_claimed": false,
+        "truth_boundary": {
+          "fit_is_not_formal_eligibility": true,
+          "programme_or_tender_value_is_not_revenue": true,
+          "external_action_requires_human_approval": true
+        }
+      },
+      "action_pack_v1": {
+        "schema_version": "citizen-opportunity-action-pack/1.0",
+        "opportunity_id": "ted_896254_2026",
+        "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
+        "route": "REVIEW",
+        "qualification_score": 57,
+        "deadline": null,
+        "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
+        "why_now": "Opportunity is open.",
+        "matching_proofs": [
+          {
+            "id": "careos",
+            "name": "CareOS",
+            "score": 56,
+            "evidence": [
+              "https://github.com/mikelninh/care-os",
+              "https://mikelninh.github.io/careos/"
+            ],
+            "limitations": [
+              "synthetic/deidentified research only",
+              "not for clinical use",
+              "production G1 is explicitly blocked",
+              "real clinical and hospital evidence required"
+            ]
+          },
+          {
+            "id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          }
+        ],
+        "blockers": [
+          "Full procurement documents not yet reviewed",
+          "Formal suitability, references and value not yet established"
+        ],
+        "steps": [
+          "Open the official TED notice",
+          "Check scope, deadline, eligibility and references",
+          "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+          "Only after approval: prepare submission or partner outreach"
+        ],
+        "next_action": "Open the official TED notice",
+        "approval_gate": {
+          "required": true,
+          "reason": "Any external submission, outreach, bid or commitment is consequential."
+        },
+        "revenue_eur": null,
+        "truth_boundary": "No revenue is recorded until a contract, award or payment is evidenced."
+      },
+      "candidate_partners": [],
+      "pipeline": {
+        "opportunity_id": "ted_896254_2026",
+        "status": "FOUND",
+        "decision": "PENDING",
+        "next_action": "Open the official TED notice",
+        "outcome_revenue_eur": null,
+        "outcome_evidence": null
+      }
+    },
+    {
       "id": "ted_854355_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Öffentlichkeitsarbeit – Rahmenvereinbarung zur kommunikativen Unterstützung der Öffentlichkeitsarbeit des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (BMUKN)",
@@ -3262,7 +4186,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 20
+          "days": 19
         },
         "proof_matches": [
           {
@@ -3486,7 +4410,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 31
+          "days": 30
         },
         "proof_matches": [
           {
@@ -3709,7 +4633,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "URGENT",
-          "days": 6
+          "days": 5
         },
         "proof_matches": [
           {
@@ -4561,6 +5485,228 @@
       }
     },
     {
+      "id": "ted_873088_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Server – KI-System KCCM",
+      "deadline": "2027-01-05T23:59:59+01:00",
+      "buyer_or_program": "Universitätsmedizin Greifswald KöR",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/873088-2026"
+      ],
+      "ted": {
+        "publication_number": "873088-2026",
+        "publication_date": "2026-12-16+01:00",
+        "cpv": [
+          "48820000",
+          "48820000"
+        ]
+      },
+      "discovery_origin": "TED_AUTOMATED",
+      "qualification": {
+        "opportunity_id": "ted_873088_2026",
+        "qualification_score": 53,
+        "qualified": false,
+        "route": "REVIEW",
+        "deadline": {
+          "state": "SOON",
+          "days": 14
+        },
+        "proof_matches": [
+          {
+            "proof_id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "hits": [
+              "public",
+              "eligibility",
+              "approval"
+            ],
+            "readiness": "WORKING_PROTOTYPES·PROD_SHADOW_PILOT_ONLY",
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "proof_id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "proof_id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "hits": [
+              "approval",
+              "public"
+            ],
+            "readiness": "WORKING_PROOF_SYSTEM·PROD_CONTROLLED_PILOT_READY",
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "proof_id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "hits": [
+              "review",
+              "public"
+            ],
+            "readiness": "WORKING_DOCUMENT_AI_PROOF·PROD_CONTROLLED_PRODUCTION_CANDIDATE",
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "revenue_eur": null,
+        "revenue_claimed": false,
+        "truth_boundary": {
+          "fit_is_not_formal_eligibility": true,
+          "programme_or_tender_value_is_not_revenue": true,
+          "external_action_requires_human_approval": true
+        }
+      },
+      "action_pack_v1": {
+        "schema_version": "citizen-opportunity-action-pack/1.0",
+        "opportunity_id": "ted_873088_2026",
+        "headline": "Deutschland – Server – KI-System KCCM",
+        "route": "REVIEW",
+        "qualification_score": 53,
+        "deadline": "2027-01-05T23:59:59+01:00",
+        "buyer_or_program": "Universitätsmedizin Greifswald KöR",
+        "why_now": "Deadline is within fourteen days.",
+        "matching_proofs": [
+          {
+            "id": "care-public-service",
+            "name": "CARE / Public Service systems",
+            "score": 29,
+            "evidence": [
+              "https://github.com/mikelninh/care-abundance-mission",
+              "https://github.com/mikelninh/public-service-passport"
+            ],
+            "limitations": [
+              "not a production Fachverfahren",
+              "formal administrative decisions must remain with authorised authorities",
+              "real institutional and delivery evidence is required"
+            ]
+          },
+          {
+            "id": "digital-worker-factory",
+            "name": "Digital Worker Factory / OpsPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/digital-worker-factory"
+            ],
+            "limitations": [
+              "shared Production Platform v1 exists and is CI-tested",
+              "each concrete product deployment still needs durable environment bindings and operating evidence",
+              "external actions remain approval-gated"
+            ]
+          },
+          {
+            "id": "gitlaw",
+            "name": "GitLaw",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/gitlaw",
+              "https://mikelninh.github.io/gitlaw/"
+            ],
+            "limitations": [
+              "not legal advice",
+              "writes and consequential actions require human approval",
+              "real law-firm validation, environment restore evidence and measured operating SLOs remain required"
+            ]
+          },
+          {
+            "id": "pruefpilot",
+            "name": "PrüfPilot",
+            "score": 21,
+            "evidence": [
+              "https://github.com/mikelninh/pruefpilot",
+              "https://pruefpilot-v5-api.vercel.app/api/docs"
+            ],
+            "limitations": [
+              "full durable Production Platform v1 path is integration-tested against Postgres 17 in CI",
+              "the public/demo deployment is not evidence that a dedicated managed production environment is configured",
+              "qualified reviewer/security/integration validation remains external"
+            ]
+          }
+        ],
+        "blockers": [
+          "Full procurement documents not yet reviewed",
+          "Formal suitability, references and value not yet established"
+        ],
+        "steps": [
+          "Open the official TED notice",
+          "Check scope, deadline, eligibility and references",
+          "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+          "Only after approval: prepare submission or partner outreach"
+        ],
+        "next_action": "Open the official TED notice",
+        "approval_gate": {
+          "required": true,
+          "reason": "Any external submission, outreach, bid or commitment is consequential."
+        },
+        "revenue_eur": null,
+        "truth_boundary": "No revenue is recorded until a contract, award or payment is evidenced."
+      },
+      "candidate_partners": [],
+      "pipeline": {
+        "opportunity_id": "ted_873088_2026",
+        "status": "FOUND",
+        "decision": "PENDING",
+        "next_action": "Open the official TED notice",
+        "outcome_revenue_eur": null,
+        "outcome_evidence": null
+      }
+    },
+    {
       "id": "ted_863628_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – Softwarepaket für das Beschaffungswesen – Beschaffung einer ganzheitlichen Verhandlungsplattform als Software as a Service",
@@ -5007,11 +6153,11 @@
       }
     },
     {
-      "id": "ted_873088_2026",
+      "id": "ted_898493_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Server – KI-System KCCM",
-      "deadline": "2027-01-05T23:59:59+01:00",
-      "buyer_or_program": "Universitätsmedizin Greifswald KöR",
+      "headline": "Deutschland – Softwareprogrammierung und -beratung – Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)",
+      "deadline": "2027-01-06T23:59:59+01:00",
+      "buyer_or_program": "Nordseebad Carolinensiel-Harlesiel GmbH",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
       "fit_score": 50,
       "product_matches": [],
@@ -5028,19 +6174,23 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/873088-2026"
+        "https://ted.europa.eu/de/notice/-/detail/898493-2026"
       ],
       "ted": {
-        "publication_number": "873088-2026",
-        "publication_date": "2026-12-16+01:00",
+        "publication_number": "898493-2026",
+        "publication_date": "2026-12-23+01:00",
         "cpv": [
-          "48820000",
-          "48820000"
+          "72200000",
+          "72212000",
+          "72212900",
+          "72200000",
+          "72212000",
+          "72212900"
         ]
       },
       "discovery_origin": "TED_AUTOMATED",
       "qualification": {
-        "opportunity_id": "ted_873088_2026",
+        "opportunity_id": "ted_898493_2026",
         "qualification_score": 51,
         "qualified": false,
         "route": "REVIEW",
@@ -5136,12 +6286,12 @@
       },
       "action_pack_v1": {
         "schema_version": "citizen-opportunity-action-pack/1.0",
-        "opportunity_id": "ted_873088_2026",
-        "headline": "Deutschland – Server – KI-System KCCM",
+        "opportunity_id": "ted_898493_2026",
+        "headline": "Deutschland – Softwareprogrammierung und -beratung – Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)",
         "route": "REVIEW",
         "qualification_score": 51,
-        "deadline": "2027-01-05T23:59:59+01:00",
-        "buyer_or_program": "Universitätsmedizin Greifswald KöR",
+        "deadline": "2027-01-06T23:59:59+01:00",
+        "buyer_or_program": "Nordseebad Carolinensiel-Harlesiel GmbH",
         "why_now": "Opportunity is open.",
         "matching_proofs": [
           {
@@ -5220,7 +6370,7 @@
       },
       "candidate_partners": [],
       "pipeline": {
-        "opportunity_id": "ted_873088_2026",
+        "opportunity_id": "ted_898493_2026",
         "status": "FOUND",
         "decision": "PENDING",
         "next_action": "Open the official TED notice",
@@ -5272,7 +6422,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 16
+          "days": 15
         },
         "proof_matches": [
           {
@@ -5494,7 +6644,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "OPEN",
-          "days": 27
+          "days": 26
         },
         "proof_matches": [
           {
@@ -9538,7 +10688,7 @@
         "route": "PARTNER_FIRST",
         "deadline": {
           "state": "EXPIRED",
-          "days": -91
+          "days": -92
         },
         "proof_matches": [
           {
@@ -9838,7 +10988,7 @@
         "route": "SUBCONTRACT_OR_PARTNER",
         "deadline": {
           "state": "EXPIRED",
-          "days": -102
+          "days": -103
         },
         "proof_matches": [
           {
@@ -10138,7 +11288,7 @@
         "route": "CONSORTIUM_PARTNER",
         "deadline": {
           "state": "EXPIRED",
-          "days": -97
+          "days": -98
         },
         "proof_matches": [
           {
@@ -10359,7 +11509,7 @@
         "route": "MONITOR_NEXT_ROUND",
         "deadline": {
           "state": "EXPIRED",
-          "days": -120
+          "days": -121
         },
         "proof_matches": [
           {
@@ -10566,7 +11716,7 @@
         "route": "DIRECT_APPLICATION",
         "deadline": {
           "state": "EXPIRED",
-          "days": -99
+          "days": -100
         },
         "proof_matches": [
           {
@@ -10780,7 +11930,7 @@
         "route": "CONSORTIUM_PARTNER",
         "deadline": {
           "state": "EXPIRED",
-          "days": -89
+          "days": -90
         },
         "proof_matches": [
           {
@@ -10994,7 +12144,7 @@
         "route": "DIRECT_APPLICATION",
         "deadline": {
           "state": "EXPIRED",
-          "days": -111
+          "days": -112
         },
         "proof_matches": [
           {
@@ -11211,7 +12361,7 @@
         "route": "REVIEW",
         "deadline": {
           "state": "EXPIRED",
-          "days": -20
+          "days": -21
         },
         "proof_matches": [
           {

@@ -1,9 +1,205 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-22T14:07:45.295Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261122 SORT BY publication-date DESC",
+  "generated_at": "2026-12-23T13:53:45.052Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261123 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_896254_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
+      "deadline": null,
+      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CareOS"
+      ],
+      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
+      ],
+      "ted": {
+        "publication_number": "896254-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000",
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000"
+        ]
+      }
+    },
+    {
+      "id": "ted_896835_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Verfassern – Rahmenvertrag Erstellung von DAAD-Veröffentlichungen (Print-, Online- und Multimedia): Konzeption, Redaktion, Gestaltung, Lektorat, Übersetzung, Satz etc.",
+      "deadline": null,
+      "buyer_or_program": "Deutscher Akademischer Austauschdienst e. V.",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896835-2026"
+      ],
+      "ted": {
+        "publication_number": "896835-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "92312210",
+          "79822500",
+          "92110000",
+          "92312210",
+          "79822500",
+          "92110000"
+        ]
+      }
+    },
+    {
+      "id": "ted_896896_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+      "deadline": "2027-01-08T23:59:00+01:00",
+      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 58,
+      "product_matches": [
+        "GitLaw"
+      ],
+      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
+      ],
+      "ted": {
+        "publication_number": "896896-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "79140000",
+          "79140000"
+        ]
+      }
+    },
+    {
+      "id": "ted_898493_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Softwareprogrammierung und -beratung – Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)",
+      "deadline": "2027-01-06T23:59:59+01:00",
+      "buyer_or_program": "Nordseebad Carolinensiel-Harlesiel GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/898493-2026"
+      ],
+      "ted": {
+        "publication_number": "898493-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "72200000",
+          "72212000",
+          "72212900",
+          "72200000",
+          "72212000",
+          "72212900"
+        ]
+      }
+    },
+    {
+      "id": "ted_898027_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Unternehmens- und Managementberatung – Vergabeverfahren der Thüga AG - Guppenrahmenvereinbarungen Beratungsleistungen",
+      "deadline": null,
+      "buyer_or_program": "Thüga Aktiengesellschaft",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/898027-2026"
+      ],
+      "ted": {
+        "publication_number": "898027-2026",
+        "publication_date": "2026-12-23+01:00",
+        "cpv": [
+          "79410000",
+          "79410000",
+          "79410000",
+          "79410000",
+          "79411000",
+          "71300000",
+          "71310000",
+          "71541000",
+          "72220000",
+          "79417000",
+          "79411000"
+        ]
+      }
+    },
     {
       "id": "ted_893285_2026",
       "type": "tender_candidate",
