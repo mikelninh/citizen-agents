@@ -1,9 +1,44 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-24T13:58:09.485Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261124 SORT BY publication-date DESC",
+  "generated_at": "2026-12-25T13:53:53.383Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261125 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_901848_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Bereitstellung, Customizing, Betrieb sowie Weiterentwicklung eines landesweiten touristischen Datenmanagementsystems",
+      "deadline": null,
+      "buyer_or_program": "TMB Tourismus-Marketing Brandenburg GmbH",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/901848-2026"
+      ],
+      "ted": {
+        "publication_number": "901848-2026",
+        "publication_date": "2026-12-24+01:00",
+        "cpv": [
+          "72000000",
+          "48000000",
+          "72000000",
+          "48000000"
+        ]
+      }
+    },
     {
       "id": "ted_900323_2026",
       "type": "tender_candidate",
@@ -68,41 +103,6 @@
           "80521000",
           "80522000",
           "80420000"
-        ]
-      }
-    },
-    {
-      "id": "ted_901848_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Bereitstellung, Customizing, Betrieb sowie Weiterentwicklung eines landesweiten touristischen Datenmanagementsystems",
-      "deadline": null,
-      "buyer_or_program": "TMB Tourismus-Marketing Brandenburg GmbH",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/901848-2026"
-      ],
-      "ted": {
-        "publication_number": "901848-2026",
-        "publication_date": "2026-12-24+01:00",
-        "cpv": [
-          "72000000",
-          "48000000",
-          "72000000",
-          "48000000"
         ]
       }
     },
@@ -175,17 +175,17 @@
       }
     },
     {
-      "id": "ted_896896_2026",
+      "id": "ted_896254_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
-      "deadline": "2027-01-08T23:59:00+01:00",
-      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
+      "deadline": null,
+      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
+      "fit_score": 50,
       "product_matches": [
-        "GitLaw"
+        "CareOS"
       ],
-      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
+      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
       "blockers": [
         "Full procurement documents not yet reviewed",
         "Formal suitability, references and value not yet established"
@@ -198,14 +198,20 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
+        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
       ],
       "ted": {
-        "publication_number": "896896-2026",
+        "publication_number": "896254-2026",
         "publication_date": "2026-12-23+01:00",
         "cpv": [
-          "79140000",
-          "79140000"
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000",
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000"
         ]
       }
     },
@@ -249,17 +255,17 @@
       }
     },
     {
-      "id": "ted_896254_2026",
+      "id": "ted_896896_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
-      "deadline": null,
-      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
+      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+      "deadline": "2027-01-08T23:59:00+01:00",
+      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
+      "fit_score": 58,
       "product_matches": [
-        "CareOS"
+        "GitLaw"
       ],
-      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
+      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
       "blockers": [
         "Full procurement documents not yet reviewed",
         "Formal suitability, references and value not yet established"
@@ -272,20 +278,14 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
+        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
       ],
       "ted": {
-        "publication_number": "896254-2026",
+        "publication_number": "896896-2026",
         "publication_date": "2026-12-23+01:00",
         "cpv": [
-          "48822000",
-          "51611100",
-          "32420000",
-          "50312000",
-          "48822000",
-          "51611100",
-          "32420000",
-          "50312000"
+          "79140000",
+          "79140000"
         ]
       }
     },
@@ -962,41 +962,6 @@
       }
     },
     {
-      "id": "ted_862351_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 4,5 und 6 , Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI",
-      "deadline": null,
-      "buyer_or_program": "Staatliches Bauamt Krumbach",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [
-        "CARE / Public Service systems"
-      ],
-      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/862351-2026"
-      ],
-      "ted": {
-        "publication_number": "862351-2026",
-        "publication_date": "2026-12-11+01:00",
-        "cpv": [
-          "71000000",
-          "71000000"
-        ]
-      }
-    },
-    {
       "id": "ted_863477_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Projekt 1023: Prüfkriterien für Reinforcement Learning (RL-Criteria)",
@@ -1059,6 +1024,41 @@
         "cpv": [
           "79341400",
           "79341400"
+        ]
+      }
+    },
+    {
+      "id": "ted_862351_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen – Neubau MINT-Zentrum Dillingen - Leistungen der Planung der Technischen Ausrüstung Gebäudeautomation, Anlagengruppen 4,5 und 6 , Leistungsphasen 1-3, 5-9 gemäß §§ 53 ff. HOAI",
+      "deadline": null,
+      "buyer_or_program": "Staatliches Bauamt Krumbach",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CARE / Public Service systems"
+      ],
+      "why_fit": "Keyword-level discovery matched CARE / Public Service systems. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/862351-2026"
+      ],
+      "ted": {
+        "publication_number": "862351-2026",
+        "publication_date": "2026-12-11+01:00",
+        "cpv": [
+          "71000000",
+          "71000000"
         ]
       }
     },
@@ -1133,6 +1133,41 @@
       }
     },
     {
+      "id": "ted_856662_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
+      "deadline": null,
+      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+      ],
+      "ted": {
+        "publication_number": "856662-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "38000000",
+          "38622000",
+          "38000000",
+          "38622000"
+        ]
+      }
+    },
+    {
       "id": "ted_856738_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Beschaffung und Integration eines mandantenfähigen KI-Stacks",
@@ -1184,41 +1219,6 @@
           "72263000",
           "72310000",
           "72514000"
-        ]
-      }
-    },
-    {
-      "id": "ted_856662_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
-      "deadline": null,
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
-      ],
-      "ted": {
-        "publication_number": "856662-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "38000000",
-          "38622000",
-          "38000000",
-          "38622000"
         ]
       }
     },
@@ -1745,39 +1745,6 @@
         "cpv": [
           "79341400",
           "79341400"
-        ]
-      }
-    },
-    {
-      "id": "ted_817004_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Internetseitenbetreiberdienste – Lernplattform ILIAS - PR1272158-9753-I",
-      "deadline": null,
-      "buyer_or_program": "Fraunhofer-Gesellschaft - Einkauf B12",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/817004-2026"
-      ],
-      "ted": {
-        "publication_number": "817004-2026",
-        "publication_date": "2026-11-24+01:00",
-        "cpv": [
-          "72415000",
-          "72415000"
         ]
       }
     }
