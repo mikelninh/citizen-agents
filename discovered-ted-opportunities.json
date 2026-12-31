@@ -1,9 +1,50 @@
 {
   "schema_version": "citizen-ted-discovery/1.0",
-  "generated_at": "2026-12-30T14:24:26.799Z",
-  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261130 SORT BY publication-date DESC",
+  "generated_at": "2026-12-31T14:36:36.117Z",
+  "query": "((FT~\"artificial intelligence\") OR (FT~\"künstliche Intelligenz\") OR (FT~\"agentic AI\") OR (FT~LLM) OR (FT~\"machine learning\")) AND buyer-country=DEU AND PD>=20261201 SORT BY publication-date DESC",
   "coverage_complete": false,
   "items": [
+    {
+      "id": "ted_911599_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Bereitstellung von Software – API-Managementlösung",
+      "deadline": null,
+      "buyer_or_program": "Techniker Krankenkasse",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [
+        "CareOS"
+      ],
+      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/911599-2026"
+      ],
+      "ted": {
+        "publication_number": "911599-2026",
+        "publication_date": "2026-12-31+01:00",
+        "cpv": [
+          "72268000",
+          "72222300",
+          "72227000",
+          "72540000",
+          "72268000",
+          "72222300",
+          "72227000",
+          "72540000"
+        ]
+      }
+    },
     {
       "id": "ted_905406_2026",
       "type": "tender_candidate",
@@ -278,17 +319,17 @@
       }
     },
     {
-      "id": "ted_896254_2026",
+      "id": "ted_896896_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
-      "deadline": null,
-      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
+      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
+      "deadline": "2027-01-08T23:59:00+01:00",
+      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
+      "fit_score": 58,
       "product_matches": [
-        "CareOS"
+        "GitLaw"
       ],
-      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
+      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
       "blockers": [
         "Full procurement documents not yet reviewed",
         "Formal suitability, references and value not yet established"
@@ -301,20 +342,14 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
+        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
       ],
       "ted": {
-        "publication_number": "896254-2026",
+        "publication_number": "896896-2026",
         "publication_date": "2026-12-23+01:00",
         "cpv": [
-          "48822000",
-          "51611100",
-          "32420000",
-          "50312000",
-          "48822000",
-          "51611100",
-          "32420000",
-          "50312000"
+          "79140000",
+          "79140000"
         ]
       }
     },
@@ -358,17 +393,17 @@
       }
     },
     {
-      "id": "ted_896896_2026",
+      "id": "ted_896254_2026",
       "type": "tender_candidate",
-      "headline": "Deutschland – Rechtsberatung und -auskunft – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
-      "deadline": "2027-01-08T23:59:00+01:00",
-      "buyer_or_program": "Fraunhofer-Gesellschaft zur Förderung der Angewandten Forschung e.V.",
+      "headline": "Deutschland – Computerserver – Serverbeschaffung 02/2026",
+      "deadline": null,
+      "buyer_or_program": "Universitätsklinikum Schleswig-Holstein AöR",
       "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 58,
+      "fit_score": 50,
       "product_matches": [
-        "GitLaw"
+        "CareOS"
       ],
-      "why_fit": "Keyword-level discovery matched GitLaw. Full requirements still need review.",
+      "why_fit": "Keyword-level discovery matched CareOS. Full requirements still need review.",
       "blockers": [
         "Full procurement documents not yet reviewed",
         "Formal suitability, references and value not yet established"
@@ -381,14 +416,20 @@
       ],
       "source_status": "OFFICIAL_TED_API",
       "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/896896-2026"
+        "https://ted.europa.eu/de/notice/-/detail/896254-2026"
       ],
       "ted": {
-        "publication_number": "896896-2026",
+        "publication_number": "896254-2026",
         "publication_date": "2026-12-23+01:00",
         "cpv": [
-          "79140000",
-          "79140000"
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000",
+          "48822000",
+          "51611100",
+          "32420000",
+          "50312000"
         ]
       }
     },
@@ -1236,41 +1277,6 @@
       }
     },
     {
-      "id": "ted_856662_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
-      "deadline": null,
-      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
-      ],
-      "ted": {
-        "publication_number": "856662-2026",
-        "publication_date": "2026-12-09+01:00",
-        "cpv": [
-          "38000000",
-          "38622000",
-          "38000000",
-          "38622000"
-        ]
-      }
-    },
-    {
       "id": "ted_856738_2026",
       "type": "tender_candidate",
       "headline": "Deutschland – IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung – Beschaffung und Integration eines mandantenfähigen KI-Stacks",
@@ -1322,6 +1328,41 @@
           "72263000",
           "72310000",
           "72514000"
+        ]
+      }
+    },
+    {
+      "id": "ted_856662_2026",
+      "type": "tender_candidate",
+      "headline": "Deutschland – Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser) – V427_2026 – WI-AOS – Toroid-Spiegel für KMC-1 (Bessy II+)",
+      "deadline": null,
+      "buyer_or_program": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB)",
+      "potential": "Public procurement opportunity; value must be checked in the original notice.",
+      "fit_score": 50,
+      "product_matches": [],
+      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
+      "blockers": [
+        "Full procurement documents not yet reviewed",
+        "Formal suitability, references and value not yet established"
+      ],
+      "action_pack": [
+        "Open the official TED notice",
+        "Check scope, deadline, eligibility and references",
+        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
+        "Only after approval: prepare submission or partner outreach"
+      ],
+      "source_status": "OFFICIAL_TED_API",
+      "sources": [
+        "https://ted.europa.eu/de/notice/-/detail/856662-2026"
+      ],
+      "ted": {
+        "publication_number": "856662-2026",
+        "publication_date": "2026-12-09+01:00",
+        "cpv": [
+          "38000000",
+          "38622000",
+          "38000000",
+          "38622000"
         ]
       }
     },
@@ -1679,39 +1720,6 @@
         "cpv": [
           "72415000",
           "72415000"
-        ]
-      }
-    },
-    {
-      "id": "ted_829935_2026",
-      "type": "tender_candidate",
-      "headline": "Deutschland – Programmierung von Anwendersoftware – Beschaffung einer KI-Plattform",
-      "deadline": null,
-      "buyer_or_program": "Hamburgische Investitions- und Förderbank (IFB)",
-      "potential": "Public procurement opportunity; value must be checked in the original notice.",
-      "fit_score": 50,
-      "product_matches": [],
-      "why_fit": "AI-related German procurement candidate requiring manual qualification.",
-      "blockers": [
-        "Full procurement documents not yet reviewed",
-        "Formal suitability, references and value not yet established"
-      ],
-      "action_pack": [
-        "Open the official TED notice",
-        "Check scope, deadline, eligibility and references",
-        "Run proof matcher and decide DIRECT_BID_REVIEW vs PARTNER_FIRST",
-        "Only after approval: prepare submission or partner outreach"
-      ],
-      "source_status": "OFFICIAL_TED_API",
-      "sources": [
-        "https://ted.europa.eu/de/notice/-/detail/829935-2026"
-      ],
-      "ted": {
-        "publication_number": "829935-2026",
-        "publication_date": "2026-11-30+01:00",
-        "cpv": [
-          "72212000",
-          "72212000"
         ]
       }
     }
